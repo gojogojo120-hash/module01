@@ -1,0 +1,25 @@
+
+MINUTES - AUBE Range Marketing Launch
+
+- Date: today
+- Participants: me (project manager, chairing), Marek (manager), Sofia (designer), Léo (marketing)
+
+DECISIONS
+- Retail price of the AUBE bedside lamp: EUR 79 (not EUR 89), because Bazar Betelgeuse positions AUBE as entry level and the margin is still profitable (checked with Thomas).
+- Photo shoot in 14 days (not in 11), because the photographer is not available on the first date; date to be confirmed with the photographer.
+- Ad budget: EUR 12,000 (not EUR 15,000), mainly ads on the Sub-Etha network plus inserts in the Hitchhiker's Guide to the Galaxy; subject to approval by the finance department.
+
+ACTIONS
+| What                                                           | Who    | By when                      |
+|----------------------------------------------------------------|--------|------------------------------|
+| Write and send the brief for the photo shoot                   | Sofia  | in 1 week                    |
+| Redo the breakdown of the EUR 12,000 ad budget                 | Léo    | in 4 days                    |
+| Get the EUR 12,000 budget approved by finance                  | Marek  | in 8 days                    |
+| Send the influencer list with a cost estimate                  | Léo    | in 8 days                    |
+| Confirm the photo shoot date with the photographer             | Me     | as soon as possible          |
+| Correct the retail price to EUR 79                             | Me     | today                        |
+
+OPEN ISSUES
+- Influencers: pay them or only send them lamps? To be decided once the budget is approved.
+- Approval of the EUR 12,000 budget by finance (pending).
+- Photographer's availability for the shoot in 14 days (to be confirmed).

@@ -1,0 +1,12 @@
+
+| Action                                                                                    | Owner  | Deadline                           |
+|-------------------------------------------------------------------------------------------|--------|------------------------------------|
+| Send the matt brass renders of the 3 lamps to Helena                                      | Sofia  | in 3 days                          |
+| Produce the 3 matt brass prototypes                                                       | Thomas | in 9 days                          |
+| Deliver the 1,500 globes to the Light City site                                           | Kofi   | in 3 weeks (21 days)               |
+| Confirm the exact number of globes to the carrier (1,500 + 300 later)                     | Thomas | in 4 days                          |
+| Confirm the 300 extra globes with Kofi (delivered 1 week after the first delivery)        | Me     | in 4 days                          |
+| Call Helena and give a firm answer on quantities                                          | Me     | in 2-3 days                        |
+| Send the AUBE status update to Marek (risks + proposal)                                   | Me     | in 2 days, before 9am              |
+| Ask Helena when the packaging files are due and if she must approve them before printing  | Me     | today                              |
+| Prepare the AUBE packaging with the new Bazar Betelgeuse logo                             | Sofia  | before the logo change, in 10 days |
